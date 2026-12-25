@@ -1,0 +1,6 @@
+{
+  "name": "PrepDesk",
+  "description": "Technical interview question generator and practice workbench powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
